@@ -1,0 +1,9 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities) source(none);
+@import "./styles/base.css";
+@import "./styles/shell.css";
+@import "./styles/overview.css";
+@import "./styles/forms.css";
+@import "./styles/learning.css";
+@import "./styles/curriculum.css";
+@import "./styles/responsive.css";

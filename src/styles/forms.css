@@ -1,0 +1,131 @@
+.filters,
+.form-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 11px;
+  align-items: end;
+}
+.filters .field:first-child {
+  flex: 2 1 220px;
+}
+.filters .field:not(:first-child),
+.form-grid .field {
+  flex: 1 1 130px;
+}
+.field {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+  color: #3d4960;
+  font-size: 12px;
+  font-weight: 680;
+}
+.field small {
+  color: var(--muted);
+  font-weight: 450;
+}
+.form {
+  display: grid;
+  gap: 13px;
+  min-width: 0;
+}
+.form > .btn,
+.form > .actions {
+  justify-self: start;
+}
+.check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+}
+.result-count {
+  color: var(--muted);
+  font-size: 12px;
+}
+.table-scroll {
+  overflow: auto;
+  min-width: 0;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+  color: #2f3f59;
+}
+td,
+th {
+  border-bottom: 1px solid #e7ebf4;
+  text-align: left;
+  padding: 9px 10px;
+  vertical-align: middle;
+}
+th {
+  background: #f4f5fa;
+  color: #475573;
+  font-size: 11px;
+  white-space: nowrap;
+}
+td small,
+.list-row small {
+  display: block;
+  color: #52607b;
+  margin-top: 3px;
+}
+td a:not(.btn) {
+  color: #4536bd;
+}
+td progress {
+  min-width: 55px;
+  margin-top: 5px;
+}
+tbody tr:last-child td {
+  border: 0;
+}
+.list-row {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.note,
+.callout {
+  padding: 11px 13px;
+  background: #f5f4ff;
+  border: 1px solid #e5dffa;
+  border-radius: 11px;
+  color: #342854;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.toast {
+  position: fixed;
+  bottom: 18px;
+  right: 18px;
+  z-index: 10;
+  background: #23334f;
+  color: #fff;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px #23334f3d;
+  padding: 10px 12px;
+  gap: 4px 12px;
+  width: min(350px, calc(100% - 28px));
+  font-size: 12px;
+}
+.toast > span {
+  grid-column: 1;
+  line-height: 1.35;
+}
+.toast .icon-btn {
+  color: #fff;
+  grid-row: 1/3;
+  grid-column: 2;
+}
+.toast.error {
+  background: #8d2138;
+}
