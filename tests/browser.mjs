@@ -42,6 +42,17 @@ try {
   page.on("dialog", (dialog) => dialog.accept());
   page.setDefaultTimeout(9500);
   await choose(page, "student/dashboard", "Welcome back, Alex!");
+  const logo = page.locator(".sidebar .brand img");
+  await logo.evaluate((img) => img.decode());
+  const favicon = await page.locator('link[rel="icon"]').getAttribute("href");
+  assert.match(favicon || "", /brand\/learnsphere-mark[.]svg$/);
+  assert.equal(
+    await logo.evaluate((img) => img.currentSrc),
+    new URL(favicon, page.url()).href,
+  );
+  const icon = await page.request.get(new URL(favicon, page.url()).href);
+  assert.equal(icon.status(), 200);
+  assert.match(await icon.text(), /LearnSphere icon/);
   await page.evaluate(() => document.fonts.ready);
   await noOverflow(page);
   await page.screenshot({

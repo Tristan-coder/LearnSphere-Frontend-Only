@@ -26,7 +26,7 @@ import {
 import { useWorkspace } from "../app/context";
 import { initials } from "./ui";
 import type { Role } from "../domain/types";
-const mark = import.meta.env.BASE_URL + "mark.svg";
+const mark = import.meta.env.BASE_URL + "brand/learnsphere-mark.svg";
 const items = {
   student: [
     ["Dashboard", "dashboard", LayoutDashboard],
